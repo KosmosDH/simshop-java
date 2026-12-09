@@ -3,12 +3,12 @@ import model.SimSale;
 import java.util.List;
 
 public interface SimShopView {
-    String[] formValues();
+    String[] formValues(); // TODO В Record
     String formTariff();
     String filterTariff();
     String filterName();
     String statPeriod();
-    String statTariff();
+    String statTariff();// TODO: Enum
     void showTable(List<SimSale> list);
     void showStatus(int shown, int total, int revenue, String average);
     void showPeriodCount(int n);
