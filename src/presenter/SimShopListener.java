@@ -6,3 +6,8 @@ public interface SimShopListener {
     void onPeriodChanged();
     void onStatTariffChanged();
 }
+<<<<<<< HEAD
+
+// TODO разделить на несколько интерфейсов
+=======
+>>>>>>> origin/main

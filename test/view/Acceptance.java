@@ -91,3 +91,8 @@ public class Acceptance {
         SwingUtilities.invokeAndWait(() -> new Acceptance().run());
     }
 }
+<<<<<<< HEAD
+
+// TODO переделать нормально
+=======
+>>>>>>> origin/main
